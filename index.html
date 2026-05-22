@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<meta name="google-site-verification" content="u-6Rcu57VVsOLdF__bhqx93NX5WnoMjSYk3vJ41WG90" />
+    <title>Graphic Design Project Brief</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --background-color: #f8fafc;
+            --card-background: #ffffff;
+            --text-color: #1e293b;
+            --border-color: #cbd5e1;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            background: var(--card-background);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        header {
+            margin-bottom: 32px;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 20px;
+        }
+        h1 {
+            color: #0f172a;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+        .notice-box {
+            background-color: #eff6ff;
+            border-left: 4px solid var(--primary-color);
+            padding: 15px;
+            border-radius: 0 8px 8px 0;
+            font-size: 14px;
+            color: #1e40af;
+        }
+        .notice-box a {
+            color: #1e40af;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        fieldset {
+            border: none;
+            margin-bottom: 30px;
+        }
+        legend {
+            font-size: 18px;
+            font-weight: 600;
+            color: #334155;
+            margin-bottom: 16px;
+            display: block;
+            width: 100%;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-size: 15px;
+            transition: border-color 0.2s;
+            background-color: #fff;
+        }
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(37, 99, 219, 0.1);
+        }
+        .checkbox-group, .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+        .checkbox-label, .radio-label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            font-weight: normal;
+        }
+        input[type="checkbox"], input[type="radio"] {
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+        }
+        button {
+            display: inline-block;
+            width: 100%;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background-color: #1d4ed8;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 10px auto;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Graphic Design Project Brief</h1>
+        <div class="notice-box">
+            Please fill out this form to help me understand your project vision, goals, and requirements. If you make a mistake or need to make changes after submitting, please call or text me directly at <a href="tel:09134557321">09134557321</a>.
+        </div>
+    </header>
+    <form id="designBriefForm">
+        <fieldset>
+            <legend>1. Contact Information</legend>
+            <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" required placeholder="John Doe">
+            </div>
+            <div class="form-group">
+                <label for="brandName">Company / Brand Name *</label>
+                <input type="text" id="brandName" required placeholder="Your Business Name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" required placeholder="client@example.com">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="text" id="phone" required placeholder="08012345678">
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>2. Project Scope & Deliverables</legend>
+            <div class="form-group">
+                <label>What exactly do you need designed? (Select all that apply) *</label>
+                <div class="checkbox-group">
+                    <label class="checkbox-label"><input type="checkbox" name="deliverables" value="Logo / Brand Identity"> Logo / Brand Identity</label>
+                    <label class="checkbox-label"><input type="checkbox" name="deliverables" value="Social Media Graphics"> Social Media Graphics</label>
+                    <label class="checkbox-label"><input type="checkbox" name="deliverables" value="Flyer / Brochure / Poster"> Flyer / Brochure / Poster</label>
+                    <label class="checkbox-label"><input type="checkbox" name="deliverables" value="Product Packaging / Label"> Product Packaging / Label</label>
+                    <label class="checkbox-label"><input type="checkbox" name="deliverables" value="Website / App UI Design"> Website / App UI Design</label>
+                    <label class="checkbox-label"><input type="checkbox" name="deliverables" value="Other"> Other</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="projectDesc">Project Description *</label>
+                <textarea id="projectDesc" rows="4" required placeholder="Describe the project in your own words..."></textarea>
+            </div>
+            <div class="form-group">
+                <label>Where will this design be used? *</label>
+                <div class="radio-group">
+                    <label class="radio-label"><input type="radio" name="medium" value="Digital Only" checked> Digital (Social media, website, ads)</label>
+                    <label class="radio-label"><input type="radio" name="medium" value="Print Only"> Print (Business cards, banners, merchandise)</label>
+                    <label class="radio-label"><input type="radio" name="medium" value="Both Digital and Print"> Both Digital and Print</label>
+                </div>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>3. Creative Direction & Brand Vibe</legend>
+            <div class="form-group">
+                <label for="brandKeywords">What are 3–5 words that describe your brand personality? *</label>
+                <input type="text" id="brandKeywords" required placeholder="e.g., Bold, elegant, minimalist, playful, corporate">
+            </div>
+            <div class="form-group">
+                <label for="avoid">Things to avoid (Colors, styles, themes you hate):</label>
+                <textarea id="avoid" rows="2" placeholder="e.g., Do not use the color yellow, avoid cartoonish styles"></textarea>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>4. Content & Logistics</legend>
+            <div class="form-group">
+                <label for="designText">Design Copy / Text *</label>
+                <textarea id="designText" rows="4" required placeholder="Paste the exact headlines, body text, or contact details that must be in the design..."></textarea>
+            </div>
+            <div class="form-group">
+                <label for="deadline">Target Completion Date / Deadline *</label>
+                <input type="date" id="deadline" required>
+            </div>
+            <div class="form-group">
+                <label for="budget">Estimated Budget for this Project *</label>
+                <input type="text" id="budget" required placeholder="e.g., ₦50,000 or Open to discussion">
+            </div>
+        </fieldset>
+        <button type="submit">Submit Brief via Email</button>
+    </form>
+</div>
+<script>
+    document.getElementById('designBriefForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        // 1. Target email address
+        const recipientEmail = "netochukwuaninweze@gmail.com";
+        // 2. Fetch all values from the form inputs
+        const fullName = document.getElementById('fullName').value;
+        const brandName = document.getElementById('brandName').value;
+        const clientEmail = document.getElementById('email').value;
+        const phone = document.getElementById('phone').value;
+       
+        // Handle checkboxes for deliverables
+        const checkboxes = document.querySelectorAll('input[name="deliverables"]:checked');
+        let deliverables = [];
+        checkboxes.forEach((checkbox) => { deliverables.push(checkbox.value); });
+        deliverables = deliverables.length > 0 ? deliverables.join(', ') : "None selected";
+        const projectDesc = document.getElementById('projectDesc').value;
+        const medium = document.querySelector('input[name="medium"]:checked').value;
+        const brandKeywords = document.getElementById('brandKeywords').value;
+        const avoid = document.getElementById('avoid').value || "None specified";
+        const designText = document.getElementById('designText').value;
+        const deadline = document.getElementById('deadline').value;
+        const budget = document.getElementById('budget').value;
+        
+        // 3. Formulate the Subject line
+        const rawSubject = `Design Brief: ${brandName} - ${fullName}`;
+        const subject = encodeURIComponent(rawSubject);
+        
+        // 4. Construct the layout/body text of the email
+        let emailBody = `NEW DESIGN PROJECT BRIEF\n`;
+        emailBody += `========================================\n\n`;
+       
+        emailBody += `1. CONTACT DETAILS\n`;
+        emailBody += `----------------------------------------\n`;
+        emailBody += `Client Name: ${fullName}\n`;
+        emailBody += `Brand Name: ${brandName}\n`;
+        emailBody += `Email Address: ${clientEmail}\n`;
+        emailBody += `Phone Number: ${phone}\n\n`;
+        emailBody += `2. PROJECT SCOPE & DELIVERABLES\n`;
+        emailBody += `----------------------------------------\n`;
+        emailBody += `Required Assets: ${deliverables}\n`;
+        emailBody += `Description: ${projectDesc}\n`;
+        emailBody += `Project Medium: ${medium}\n\n`;
+        emailBody += `3. CREATIVE DIRECTION\n`;
+        emailBody += `----------------------------------------\n`;
+        emailBody += `Brand Keywords: ${brandKeywords}\n`;
+        emailBody += `Things to Avoid: ${avoid}\n\n`;
+        emailBody += `4. CONTENT & LOGISTICS\n`;
+        emailBody += `----------------------------------------\n`;
+        emailBody += `Exact Text/Copy: \n"${designText}"\n\n`;
+        emailBody += `Target Deadline: ${deadline}\n`;
+        emailBody += `Budget: ${budget}\n\n`;
+       
+        emailBody += `========================================\n`;
+        emailBody += `Submitted via Designer's Web Brief Form.`;
+        // Encode the body layout text for the mailto URL
+        const encodedBody = encodeURIComponent(emailBody);
+        
+        // 5. Intelligent Device Routing
+        // Check if the user agent matches common mobile device identifiers
+        const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        
+        if (isMobile) {
+            // Mobile Routing: Uses the standard mailto protocol to launch the device's mail app (Gmail/Apple Mail)
+            window.location.href = `mailto:${recipientEmail}?subject=${subject}&body=${encodedBody}`;
+        } else {
+            // Laptop/Desktop Routing: Directly targets Google Gmail Web platform link and opens it in a new tab
+            const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${recipientEmail}&su=${subject}&body=${encodedBody}`;
+            window.open(gmailUrl, '_blank');
+        }
+    });
+</script>
+</body>
+</html>
